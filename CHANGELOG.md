@@ -2,6 +2,26 @@
 
 ## dev
 
+## [v0.2.6](https://github.com/silx-kit/vscode-h5web/compare/v0.2.5...v0.2.6)
+
+- ✨ Upgrade H5Web to
+  [v20.0.0](https://github.com/silx-kit/h5web/releases/tag/v20.0.0)
+  - 🥳 Support float16 datasets
+  - 🎉 `< Heatmap >` Add **3D surface toggle**
+    - The surface visualization, which was previously hidden behind a flag, has
+      been fully rewritten and can now be toggled from inside the heatmap
+      visualization's toolbar.
+    - This is only the first iteration — the plan is to add axes next. We do
+      want to keep the feature as simple as possible to avoid scope creep, but
+      we're still very much keen to hear
+      [what you think](https://github.com/silx-kit/h5web/issues/1306)!
+  - ✨ `< Heatmap, Scatter >` Add _RainbowNDE_ color interpolator
+  - ✨ `< Line >` Add _Smooth_ interpolation based on PCHIP algorithm
+  - 🐛 `< Heatmap >` Fix broken heatmap visualization for uint16 datasets
+
+For the full list of changes, please refer to the
+**[release notes for v20.0.0](https://github.com/silx-kit/h5web/releases/tag/v20.0.0)**
+
 ## [v0.2.5](https://github.com/silx-kit/vscode-h5web/compare/v0.2.4...v0.2.5)
 
 - 🛠️ Set up _Trusted Publishing_
