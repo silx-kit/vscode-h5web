@@ -87,10 +87,10 @@
     "postversion": "git push && git push --tags"
   },
   "dependencies": {
-    "@h5web/app": "19.0.0",
-    "@h5web/h5wasm": "19.0.0",
+    "@h5web/app": "20.0.0",
+    "@h5web/h5wasm": "20.0.0",
     "@react-hookz/web": "26.1.0",
-    "h5wasm-plugins": "0.3.0",
+    "h5wasm-plugins": "0.4.0",
     "modern-normalize": "3.0.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
